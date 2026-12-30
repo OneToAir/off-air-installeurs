@@ -1,13 +1,13 @@
-# ATEM Leurre : installeurs
+# OFF AIR : installeurs
 
-Installeurs de l'application **ATEM Leurre**, qui simule du matériel Blackmagic sur le réseau (mélangeurs ATEM, enregistreurs HyperDeck, grilles Videohub) pour travailler sans les appareils.
+Installeurs de l'application **OFF AIR** (anciennement « ATEM Leurre »), qui simule du matériel Blackmagic sur le réseau (mélangeurs ATEM, enregistreurs HyperDeck, grilles Videohub) pour travailler sans les appareils. Interface en français, anglais, allemand, italien et espagnol.
 
 ## Télécharger
 
 Dernière version : **[page de téléchargement](https://github.com/MIXACHU/atem-leurre-installeurs/releases/latest)**
 
-- **Windows** : lancer `ATEM-Leurre-…-win.exe`. Au premier lancement, Windows affiche « Windows a protégé votre ordinateur » : cliquer sur *Informations complémentaires*, puis *Exécuter quand même*.
-- **Mac** : ouvrir `ATEM-Leurre-…-mac.dmg` et glisser l'application dans *Applications*. Au premier lancement, macOS refuse de l'ouvrir : aller dans *Réglages Système > Confidentialité et sécurité* et cliquer sur *Ouvrir quand même*.
+- **Windows** : lancer `OFF-AIR-…-win.exe`. Au premier lancement, Windows affiche « Windows a protégé votre ordinateur » : cliquer sur *Informations complémentaires*, puis *Exécuter quand même*.
+- **Mac** : ouvrir `OFF-AIR-…-mac.dmg` et glisser l'application dans *Applications*. Au premier lancement, macOS refuse de l'ouvrir : aller dans *Réglages Système > Confidentialité et sécurité* et cliquer sur *Ouvrir quand même*.
 
 Ces avertissements viennent de l'absence de signature payante de l'application.
 
